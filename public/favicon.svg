@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="4" fill="white"/>
+  <text x="2" y="24" font-family="Arial, sans-serif" font-weight="bold" font-size="20">
+    <tspan fill="#2c3e50">M</tspan><tspan fill="#3498db">A</tspan>
+  </text>
+</svg>
